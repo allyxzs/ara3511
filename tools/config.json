@@ -1,0 +1,33 @@
+{
+ "n": 3511,
+ "name": "Shutter Speed & Motion Light Calculator",
+ "function": "works the light for motion frames: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#fb7185",
+ "layout": "orbit",
+ "port": 35110,
+ "defaults": [
+  8.0,
+  1000.0,
+  400.0,
+  0.0
+ ],
+ "result": [
+  15.97,
+  2.0,
+  1000.0,
+  16.0
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"30\" width=\"84\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M30 90 L62 30 M58 90 L90 30\" stroke=\"#fb7185\" stroke-width=\"7\"/></svg>"
+}
