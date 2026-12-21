@@ -1,0 +1,10 @@
+name: ara3511
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shutter Speed & Motion Light Calculator — works the light for motion frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3511, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3511:
+    main: src/main.cr
